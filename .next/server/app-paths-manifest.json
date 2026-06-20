@@ -1,0 +1,5 @@
+{
+  "/api/status/route": "app/api/status/route.js",
+  "/api/download/route": "app/api/download/route.js",
+  "/page": "app/page.js"
+}
